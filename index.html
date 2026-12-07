@@ -10,7 +10,20 @@
 
 <body class="bg-gray-50 text-gray-400">
     <!-- ここからセクションを順に書き足していきます -->
-    <section class="py-16">
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-blue-600">Tabita</a>
+
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="#features" class="text-sm text-gray-600 hover:text-gray-900">機能</a>
+                <a href="#pricing" class="text-sm text-gray-600 hover:text-gray-900">料金</a>
+                <a href="#faq" class="text-sm text-gray-600 hover:text-gray-900">FAQ</a>
+                <a href="#" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-6 py-2 rounded-lg lg:py-3 lg:text-lg">無料で始める</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="py-16">
         <h1 class="text-gray-600 text-center text-4xl lg:text-5xl font-semibold mb-6">Tabita - 毎日のタスクを、もっと軽く</h1>
         <p class="text-center text-lg font-semibold mb-6 lg:text-2xl">Tabita はチームと個人のタスクを 1 つにまとめる、シンプルなタスク管理ツールです。</p>
         <div class="flex justify-center gap-4">
@@ -19,28 +32,117 @@
         </div>
     </section>
 
-    <section class="py-16">
+    <section id="features" class="py-16">
         <h2 class="text-center text-lg font-semibold mb-6 lg:text-2xl">主な機能</h2>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto px-6">
             <div class="shadow-md rounded-xl p-6 bg-white">
-                <div class="w-8 h-8  bg-blue-500 rounded"></div>
-                <h3>簡単追加</h3>
+                <div class="w-8 h-8 bg-blue-500 rounded mb-3"></div>
+                <h3 class="text-gray-600 font-bold">簡単追加</h3>
                 <p>ワンクリックでタスクを作成でき、面倒な入力は要りません。</p>
             </div>
 
             <div class="shadow-md rounded-xl p-6 bg-white">
-                <div class="w-8 h-8  bg-green-500 rounded"></div>
-                <h3>チーム共有</h3>
+                <div class="w-8 h-8 bg-green-500 rounded mb-3"></div>
+                <h3 class="text-gray-600 font-bold">チーム共有</h3>
                 <p>メンバー間で進捗をリアルタイムに見える化します。</p>
             </div>
 
             <div class="shadow-md rounded-xl p-6 bg-white">
-                <div class="w-8 h-8  bg-amber-500 rounded"></div>
-                <h3>通知連携</h3>
+                <div class="w-8 h-8 bg-amber-500 rounded mb-3"></div>
+                <h3 class="text-gray-600 font-bold">通知連携</h3>
                 <p>Slack やメールに重要なタスクを自動で通知します。</p>
             </div>
         </div>
     </section>
+
+    <section id="pricing" class="py-16">
+        <h2 class="text-center text-lg font-semibold mb-6 lg:text-2xl">料金プラン</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto px-6">
+            <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                <h3 class="text-center font-semibold text-gray-700">Free</h3>
+                <div class="text-center mt-3 mb-5">
+                    <span class="text-3xl font-bold text-gray-900">¥0</span>
+                    <span class="text-sm text-gray-500">/月</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 mb-6 grow text-sm text-gray-600">
+                    <li>プロジェクト 3 個まで</li>
+                    <li>基本サポート</li>
+                    <li>1GB ストレージ</li>
+                </ul>
+                <a href="#" class="block text-center bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 rounded-lg">無料で始める</a>
+            </div>
+
+            <div class="relative bg-blue-600 text-white rounded-xl shadow-xl p-6 flex flex-col md:scale-105">
+                <span class="absolute -top-3 right-4 bg-amber-400 text-amber-900 text-xs font-semibold px-2 py-1 rounded-full">人気</span>
+                <h3 class="text-center font-semibold text-blue-100">Pro</h3>
+                <div class="text-center mt-3 mb-5">
+                    <span class="text-3xl font-bold">¥1,980</span>
+                    <span class="text-sm text-blue-200">/月</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 mb-6 grow text-sm text-blue-50">
+                    <li>プロジェクト無制限</li>
+                    <li>優先サポート</li>
+                    <li>100GB ストレージ</li>
+                    <li>チーム共有機能</li>
+                </ul>
+                <a href="#" class="block text-center bg-gray-900 hover:bg-gray-700 text-white font-semibold py-2 rounded-lg">Pro を試す</a>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                <h3 class="text-center font-semibold text-gray-700">Enterprise</h3>
+                <div class="text-center mt-3 mb-5">
+                    <span class="text-3xl font-bold text-gray-900">お問合せ</span>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 mb-6 grow text-sm text-gray-600">
+                    <li>Pro の全機能</li>
+                    <li>専任サポート</li>
+                    <li>無制限ストレージ</li>
+                    <li>SSO / 監査ログ</li>
+                </ul>
+                <a href="#" class="block text-center bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 rounded-lg">相談する</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="faq" class="py-16">
+        <h2 class="text-center text-lg font-semibold mb-6 lg:text-2xl">よくある質問</h2>
+
+        <div class="max-w-2xl mx-auto px-6 space-y-3">
+            <div class="bg-white rounded-lg border border-gray-200 p-4">
+                <h3 class="font-semibold text-gray-900">無料プランで何ができますか?</h3>
+                <p class="mt-1 text-sm text-gray-500">プロジェクト 3 個まで、基本サポート付きでご利用いただけます。</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-4">
+                <h3 class="font-semibold text-gray-900">退会はいつでもできますか?</h3>
+                <p class="mt-1 text-sm text-gray-500">はい、いつでも退会可能で、解約料はかかりません。</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-4">
+                <h3 class="font-semibold text-gray-900">チームの上限はありますか?</h3>
+                <p class="mt-1 text-sm text-gray-500">Free プランは 3 名まで、Pro プランは無制限です。</p>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 p-4">
+                <h3 class="font-semibold text-gray-900">データのエクスポートはできますか?</h3>
+                <p class="mt-1 text-sm text-gray-500">CSV と JSON 形式でいつでもエクスポートできます。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center md:justify-between gap-4">
+            <p class="text-sm">© 2026 Tabita</p>
+
+            <nav class="flex flex-col md:flex-row items-center gap-2 md:gap-6 text-sm text-gray-400">
+                <a href="#" class="hover:text-white">プライバシー</a>
+                <a href="#" class="hover:text-white">利用規約</a>
+                <a href="#" class="hover:text-white">会社情報</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
